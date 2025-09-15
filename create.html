@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0ef">
+  <title>Fuge — Your Content, Amplified</title>
+  <meta name="description" content="Turn any idea into a WordPress article, LinkedIn post, and newsletter — in minutes.">
+  <link rel="preload" href="/assets/css/style.css" as="style">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-inner">
+    <a class="brand" href="/index.html"><span class="logo">Fuge</span></a>
+    <nav id="nav" class="nav">
+      <a href="/index.html">Home</a>
+      <a href="/create.html">Create</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/how-it-works.html">How it works</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+    <a class="cta btn primary" href="/pricing.html">Sign up</a>
+    <button class="hamburger" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<main>
+<section class="page-head"><div class="container"><h1>Transform your content</h1><p>Paste your draft or upload notes—Fuge will do the rest.</p></div></section>
+<section><div class="container two-col">
+  <form id="createForm" class="card form">
+    <label>Topic or Title <span class="req">*</span>
+      <input type="text" name="title" placeholder="e.g., AI role-play for sales coaching" required>
+      <small>What’s this about?</small>
+    </label>
+    <label>Source Material
+      <textarea name="source" rows="10" placeholder="Paste article text, transcript, or notes"></textarea>
+      <small>Articles, transcripts, podcast notes, outlines—all work great.</small>
+    </label>
+    <label>Goal
+      <select name="goal">
+        <option>Traffic</option><option>Leads</option><option>Awareness</option><option>Thought leadership</option>
+      </select>
+      <small>We’ll tune the tone and CTA.</small>
+    </label>
+    <label>Audience
+      <input type="text" name="audience" placeholder="e.g., Sales leaders, Enablement teams">
+    </label>
+    <label>Links
+      <input type="url" name="link" placeholder="https://yourblog.com/post">
+      <small>We’ll validate links and add UTM if needed.</small>
+    </label>
+    <label>Email <span class="req">*</span>
+      <input type="email" name="email" placeholder="name@company.com" required>
+      <small>We’ll send your results here in ~5 minutes.</small>
+    </label>
+    <fieldset class="outputs">
+      <legend>Outputs</legend>
+      <label><input type="checkbox" checked disabled> WordPress draft</label>
+      <label><input type="checkbox" checked disabled> LinkedIn post</label>
+      <label><input type="checkbox" checked disabled> Newsletter draft</label>
+    </fieldset>
+    <label class="inline"><input type="checkbox" name="hashtags" checked> Include hashtags</label>
+    <label class="inline"><input type="checkbox" name="besttime" checked> Suggest best posting time</label>
+    <label class="inline"><input type="checkbox" name="concise"> Keep tone concise/professional</label>
+    <button class="btn primary" type="submit">Generate my content →</button>
+    <p class="tiny">We process your input to generate content and then purge transient data. You control deletion of stored drafts at any time.</p>
+  </form>
+  <aside class="help">
+    <div class="card">
+      <h3>Tips for best results</h3>
+      <ul>
+        <li>Include 3–5 bullet points with your key ideas</li>
+        <li>Paste quotes, stats, or links to source material</li>
+        <li>Tell us your audience so we can tailor the voice</li>
+      </ul>
+    </div>
+  </aside>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo">Fuge</div>
+        <p>AI content repurposing for teams that ship.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="/index.html">Home</a>
+        <a href="/pricing.html">Pricing</a>
+        <a href="/how-it-works.html">How it works</a>
+        <a href="/faq.html">FAQ</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+      <div class="footer-legal">
+        <a href="#">Privacy</a> • <a href="#">Terms</a>
+        <p class="tiny">© 2025 Fuge</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>
